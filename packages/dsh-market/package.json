@@ -42,7 +42,7 @@
     "react": "^18.2.0"
   },
   "dependencies": {
-    "schemastery": "^3.18.0"
+    "@deepseek-ai/schemastery": "~3.20.0-alpha.1"
   },
   "devDependencies": {
     "@deepseek-ai/cordis": "~4.2.0-alpha.1",

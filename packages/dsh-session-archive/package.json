@@ -61,7 +61,7 @@
     "typecheck": "tsgo --noEmit && tsgo -p tsconfig.test.json --pretty false"
   },
   "dependencies": {
-    "schemastery": "^3.18.0"
+    "@deepseek-ai/schemastery": "~3.20.0-alpha.1"
   },
   "peerDependencies": {
     "@deepseek-ai/dsh": ">=0.2.3-alpha.2",
